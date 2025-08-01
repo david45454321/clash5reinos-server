@@ -1,0 +1,56 @@
+/* Fuente medieval */
+body {
+    margin: 0;
+    font-family: 'MedievalSharp', cursive;
+    background: #1b1b1b;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Encabezado */
+header {
+    background: linear-gradient(to right, #d4af37, #a37c27);
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+header button {
+    background: #fff3c4;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+header button:hover {
+    transform: scale(1.05);
+}
+
+/* Campo de batalla */
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #333 0%, #111 100%);
+    font-size: 1.3em;
+}
+
+/* Pie de página */
+footer {
+    background: #000;
+    text-align: center;
+    padding: 8px;
+    font-size: 0.9em;
+}
